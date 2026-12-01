@@ -1,1 +1,20 @@
+/*全网页背景色＆字体*/
+body {
+  background-color: #f4f6f9;
+  color:#333333;
+  font-family: sans-serif;
+  line-height: 1.6; /*行高，让文字不挤在一团*/
+  }
 
+  /* 二级标题统一样式*/
+h2 {
+    color:#2563eb;
+  }
+
+main, header {
+    max-width: 600px;
+    margin: 20px auto;
+    background-color: #ffffff;
+    padding: 24px;
+    border-radius: 12px;
+  }

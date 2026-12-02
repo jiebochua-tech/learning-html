@@ -19,3 +19,21 @@ main, header {
     border-radius: 12px;
   box-shadow: 0 4px 12px rgba(0,0,0,0.08);
   }
+img {
+  max-width: 100%;
+  border-radius: 10px;
+  height: auto;
+}
+button {
+  background-color: #2563eb;
+  border-radius: 5px;
+  color: #ffffff;
+  font-size: 15px;
+  border: 1px solid #c21010;
+  cursor: pointer;
+  padding: 10px 20px;
+}
+button:hover{
+  background-color: #ffffff;
+  color: #000000;
+}

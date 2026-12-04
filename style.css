@@ -47,3 +47,9 @@ input, textarea {
   border-radius: 6px;
   font-size: 14px;
 }
+.top-bar {
+  display: flex;
+  justify-content: space-between; /*左右两端对齐*/
+  align-items: center; /*垂直居中对齐*/
+  gap:16px; /*左右两边距离*/
+}

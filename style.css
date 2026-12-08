@@ -53,3 +53,23 @@ input, textarea {
   align-items: center; /*垂直居中对齐*/
   gap:16px; /*左右两边距离*/
 }
+.top-bar h1 {
+  margin: 0 0 6px 0;
+  font-size: 22px;
+}
+
+.top-bar p {
+  margin: 0;
+  font-size: 14px;
+  color: #64748b;
+}
+
+.nav-btn {
+  background-color: #2563eb;
+  color: #ffffff;
+  text-decoration: none;
+  padding: 8px 16px;
+  border-radius: 6px;
+  font-size: 14px;
+  white-space: nowrap;
+}

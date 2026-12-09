@@ -65,11 +65,19 @@ input, textarea {
 }
 
 .nav-btn {
-  background-color: #2563eb;
+  background-color: #24292f; /*GitHub官方黑色*/
   color: #ffffff;
+  border: 1px solid transparent;
   text-decoration: none;
   padding: 8px 16px;
   border-radius: 6px;
   font-size: 14px;
   white-space: nowrap;
+  transition: background-color 0.2s; /*让颜色变化变丝滑*/
+}
+.nav-btn:hover{
+  background-color: #ffffff;
+  border: 1px solid #64748b;
+  color: #64748b;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
 }

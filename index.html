@@ -6,7 +6,6 @@
   <title>我的练习网页</title>
   <link rel="stylesheet" href="style.css">
 </head>
-  
 <body>
   <header class="top-bar">
   <div>
@@ -31,13 +30,13 @@
     </ul>
     <h2>第三阶段学习目标（学习javascript，让网页带有功能）</h2>
      <ul> 
-      <li> (0/1)</li>
-      <li> (0/1)</li>
-      <li> (0/1)</li>
+      <li>理解变量、函数与实践监听 (0/1)</li>
+      <li>学会DOM操作（获取输入内容并动态生成卡片） (0/1)</li>
+      <li>掌握localStorage本地存储（刷新网页记录不丢失） (0/1)</li>
      </ul>
     <h2>每日打卡</h2>
     <p>请输入今天日期</p>
-    <form>
+    <form id="checkin-form">
       <p><label>今天日期：<input type="date"></label></p>
       <p><label>写句名言睿语鼓励自己：<input type="text"></label></p>
       <p><label>简单描述今日学习内容：<br>
@@ -46,8 +45,10 @@
       </p> 
       <button type="submit">提交打卡</button>
     </form>
+    <div id="record-list"></div>
     <h2>我的github主页</h2>
       <a href="https://github.com/jiebochua-tech" target="_blank">立刻访问</a>
   </main>
+<script src="script.js"></script>
 </body>
 </html>

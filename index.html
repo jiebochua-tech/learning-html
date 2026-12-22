@@ -30,15 +30,15 @@
     </ul>
     <h2>第三阶段学习目标（学习javascript，让网页带有功能）</h2>
      <ul> 
-      <li>理解变量、函数与实践监听 (1/1)</li>
+      <li>理解变量、函数与事件监听 (1/1)</li>
       <li>学会DOM操作（获取输入内容并动态生成卡片） (1/1)</li>
       <li>掌握localStorage本地存储（刷新网页记录不丢失） (0/1)</li>
      </ul>
     <h2>每日打卡</h2>
     <p>请输入今天日期</p>
     <form id="checkin-form">
-      <p><label>今天日期：<input type="date"></label></p>
-      <p><label>写句名言睿语鼓励自己：<input type="text"></label></p>
+      <p><label>今天日期：<input type="date" id="date-input" required></label></p>
+      <p><label>写句名言睿语鼓励自己：<input type="text" id="quote-input" required></label></p>
       <p><label>简单描述今日学习内容：<br>
         <textarea rows="3" cols="28" id="content-input" required></textarea>
          </label>

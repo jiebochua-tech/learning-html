@@ -5,20 +5,21 @@ const recordList = document.getElementById('record-list');
 form.addEventListener('submit', function(event) {
   event.preventDefault(); //阻止浏览器默认刷新页面的行为
 
-  const date = document.getElementbyId('date-input').value;
+  const date = document.getElementById('date-input').value;
   const quote = document.getElementById('quote-input').value;
   const content = document.getElementById('content-input').value;
 
   const card = document.createElement('div');
-  card.stylebackgroundCoor = '#f8fafc';
+  card.style.backgroundColor = '#f8fafc';
   card.style.border = '1px solid #e2e8f0';
-  card.style.radius = '8px';
+  card.style.borderRadius = '8px';
   card.style.padding = '12px';
   card.style.marginTop = '12px';
 
   card.innerHTML = `
-  <p><strong>日期：</strong>${date}</p>
-  <p><strong?每日名言：</strong>${date}</p>
+  <p><strong>📅 日期：</strong>${date}</p>
+  <p><strong>💡 每日名言：</strong>${quote}</p>
+  <p><strong>📝 学习内容：</strong>${content}</p>
   `;
 
   recordList.prepend(card);
